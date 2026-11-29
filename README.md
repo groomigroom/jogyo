@@ -4,6 +4,8 @@
 
 https://wikidocs.net/328858
 
+https://wikidocs.net/300556
+
 ```
 11/2(월)	13:00~16:00	"302호 intellij 데이터베이스 연결 관리,
 307호 pyCharm 디버깅, 테스팅 연결 관리"	"AI융합기술센터 이클립스 플러그인 관리,
