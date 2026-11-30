@@ -64,6 +64,9 @@ https://youtu.be/4lPM0qz12oM?si=X3cNBFywZp5rZffS
 [HD]자바취업대비 JPA 프로그래밍 (SpringBoot with JPA) Part.6 JPA 검색 및 정렬
 https://youtu.be/29gVLGsTtG4?si=MUTyPn-xTYXUQW7B
 
+DB 인덱스(DB index) !! 핵심만 모아서 설명합니다 !! 
+https://youtu.be/IMDH4iAQ6zM?si=BVgt5DWD7GnVKm6E
+
 
 -----------------이력서 포트폴리오 ---------------------------
 
