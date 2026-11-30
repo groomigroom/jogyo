@@ -89,6 +89,7 @@ https://youtu.be/KoRXRyx2Trg?si=g4QDYGhtyooiSE1Y
 https://youtu.be/0HQkGMJOxwo?si=R_c25KbuZOPJMXXM
 
 
+웹 보안 개념 : 1. CSRF 공격
 https://youtu.be/8H9J8lSPKuw?si=8LCudiFp7nppfYLA
 
 
