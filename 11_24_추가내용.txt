@@ -139,3 +139,8 @@ https://youtube.com/playlist?list=PL0d8NnikouEWcF1jJueLdjRIC4HsUlULi&si=id0HrFbj
 12/2 ---- 이건 아직 정리 금지
 
 ----------------------
+
+--------- 백엔드 -------------------
+
+스프링 부트 강의 - 1-3강 Spring Boot Auto Configuration
+https://youtu.be/yZzUxEp97Ho?si=6MBx90P1IN3yZkX1
