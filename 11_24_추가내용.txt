@@ -92,6 +92,10 @@ https://youtu.be/0HQkGMJOxwo?si=R_c25KbuZOPJMXXM
 웹 보안 개념 : 1. CSRF 공격
 https://youtu.be/8H9J8lSPKuw?si=8LCudiFp7nppfYLA
 
+[SQL with AI] 15강. 인덱스의 개념
+
+https://youtu.be/ePV7mgpCBzg?si=s6l3A8IHr6hqGoMK
+
 
 -----------------이력서 포트폴리오 ---------------------------
 
