@@ -17,4 +17,8 @@ https://youtu.be/IwC-BVM2_YQ?si=HtD-1HP6YmNoxJ1W
 이제 코딩 3배 빨라진다고? 커서 AI 실화? (25분 완벽 정리)
 https://youtu.be/_oEhh8666pA?si=Nd7lPAf8WthaehAn
 
+
+AI가 코딩하는 시대에 왜 우리는 까다로운 Rust를 선택해야 할까?
+https://youtu.be/8QbmtxtxQTA?si=id9NLvqm6KvuN7qo
+
 ----------------------
