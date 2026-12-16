@@ -48,3 +48,6 @@ https://okky.kr/
 
 개발자 커뮤니티 hola
 https://holaworld.io/
+
+개발자 커뮤니티 디스콰이엇
+https://disquiet.io/
